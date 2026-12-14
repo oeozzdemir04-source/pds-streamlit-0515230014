@@ -4,10 +4,10 @@
 
 | | |
 |---|---|
-| **Student** | `<NAME SURNAME>` |
-| **Student number** | `<STUDENT NUMBER>` |
-| **Live app** | `<https://YOUR-APP-NAME.streamlit.app>` |
-| **Repository** | `<https://github.com/USERNAME/REPOSITORY>` |
+| **Student** | Ömer Efe Özdemir |
+| **Student number** | 0515230014 |
+| **Live app** | `<https://YOUR-APP-NAME.streamlit.app>` *(will be updated after Streamlit Community Cloud deployment)* |
+| **Repository** | https://github.com/oeozzdemir04-source/pds-streamlit-0515230014 |
 
 ---
 
@@ -76,8 +76,8 @@ are processed with exactly the same fitted steps. The model does not need normal
 ## 4. How to run the app locally
 
 ```bash
-git clone <https://github.com/USERNAME/REPOSITORY>.git
-cd <REPOSITORY>
+git clone https://github.com/oeozzdemir04-source/pds-streamlit-0515230014.git
+cd pds-streamlit-0515230014
 python -m venv .venv
 # Windows: .venv\Scripts\activate     macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
@@ -107,9 +107,7 @@ The app opens at http://localhost:8501.
 
 ## 7. AI Use Statement
 
-> **Fill this in honestly with your own words before submitting.** Below is a draft that describes how AI was used in this project.
-
-- **Tool:** Google Antigravity (AI coding assistant, Claude model).
+- **Tool:** Google Antigravity (AI coding assistant).
 - **What it was used for:** setting up the project structure, finding a public copy of the dataset, drafting the Streamlit code for the six tabs (charts, pre-processing demos, feature importance, the pipeline and the prediction form), and drafting this README.
 - **How I checked the output:** I ran the app locally (`streamlit run app.py`) and went through every tab. I checked that the train/test split happens before any fitting and that all fitted steps are inside the `Pipeline` (no data leakage). I compared the explanations next to the charts with the numbers in the charts and tables, and I tried the prediction form with different inputs. I went through the code line by line to make sure I understand it and can explain every step.
 - **Results:** the reported accuracy and error rate are the real values computed by the app on the test set. They were not changed by hand.
