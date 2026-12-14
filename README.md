@@ -6,7 +6,7 @@
 |---|---|
 | **Student** | Ömer Efe Özdemir |
 | **Student number** | 0515230014 |
-| **Live app** | `<https://YOUR-APP-NAME.streamlit.app>` *(will be updated after Streamlit Community Cloud deployment)* |
+| **Live app** | https://pds-app-0515230014-6ve2waarwwzvbew5shvywg.streamlit.app/ |
 | **Repository** | https://github.com/oeozzdemir04-source/pds-streamlit-0515230014 |
 
 ---
